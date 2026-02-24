@@ -1,0 +1,1 @@
+The company was founded in 2020. Our main product is the RAG pipeline. Response time target is under 3 seconds.
